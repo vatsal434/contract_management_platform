@@ -374,4 +374,4 @@ For questions or issues, please open a GitHub Issue.
 
 ---
 
-**Built with ❤️ using React.js and Tailwind CSS**
+**Built using React.js and Tailwind CSS**
